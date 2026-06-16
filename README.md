@@ -17,4 +17,4 @@
 python greet.py
 ```
 
-输出：`Hello, Wolrd!`
+输出：`Hello, World!`
